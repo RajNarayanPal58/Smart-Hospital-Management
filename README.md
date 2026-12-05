@@ -10,25 +10,25 @@
 
 3. Tools 
 
-  Microsoft Excel – Data analysis and dashboard creation.
-
-Power Query – Data transformation and cleaning layer for reshaping and preparing the data
-
-Pivot Tables – Summarizing and analyzing appointment data.
-
-Pivot Charts – Visualizing appointment trends and performance.
-
-Excel Formulas – Performing calculations and deriving key metrics.
-
-Data Visualization – Presenting insights through interactive charts and graphs.
+   Microsoft Excel – Data analysis and dashboard creation.
+   
+   Power Query – Data transformation and cleaning layer for reshaping and preparing the data
+   
+   Pivot Tables – Summarizing and analyzing appointment data.
+   
+   Pivot Charts – Visualizing appointment trends and performance.
+   
+   Excel Formulas – Performing calculations and deriving key metrics.
+   
+   Data Visualization – Presenting insights through interactive charts and graphs.
 
 4. Data Source
 
-  Dataset sourced from Kaggle, containing 10,000 hospital appointment records, including patient details, city, chronic diseases, appointment types, departments, symptoms, doctor experience, consultation fees, waiting times, patient satisfaction scores, billing information, and appointment status.
+   Dataset sourced from Kaggle, containing 10,000 hospital appointment records, including patient details, city, chronic diseases, appointment types, departments, symptoms, doctor experience, consultation fees, waiting times, patient satisfaction scores, billing information, and appointment status.
 
 5. Features / Highlights
 
-  To help hospital administrators make informed operational decisions by analyzing patient appointment data, identifying factors contributing to missed appointments, comparing hospital performance across departments and cities, and understanding patient booking patterns to improve appointment management and operational efficiency.
+   To help hospital administrators make informed operational decisions by analyzing patient appointment data, identifying factors contributing to missed appointments, comparing hospital performance across departments and cities, and understanding patient booking patterns to improve appointment management and operational efficiency.
 
 • Goal of the Dashboard to deliver an interactive visual tool that:
 
@@ -88,9 +88,10 @@ These slicers provide a dynamic dashboard experience, allowing users to customiz
 
 
 
+
 7. Business Impact
 
-  The dashboard helps hospital administrators improve operational efficiency, monitor patient attendance, and make data-driven decisions by identifying appointment trends and areas requiring improvement.
+   The dashboard helps hospital administrators improve operational efficiency, monitor patient attendance, and make data-driven decisions by identifying appointment trends and areas requiring improvement.
 
 • Key Business Benefits
 
@@ -104,8 +105,8 @@ These slicers provide a dynamic dashboard experience, allowing users to customiz
 
 9. Overall Business Value
 
-  The Hospital Management Dashboard transforms raw appointment data into meaningful business insights, helping hospital administrators make informed decisions, improve operational efficiency, and enhance patient management. By identifying no-show patterns, monitoring department and city-wise performance, and analyzing appointment trends, the dashboard supports better resource planning, improved patient attendance, and more effective hospital operations.
+   The Hospital Management Dashboard transforms raw appointment data into meaningful business insights, helping hospital administrators  make informed decisions, improve operational efficiency, and enhance patient management. By identifying no-show patterns, monitoring department and city-wise performance, and analyzing appointment trends, the dashboard supports better resource planning, improved patient attendance, and more effective hospital operations.
 
 10. Screenshots / Demos
 
-    Dashboard Preview :
+    Dashboard Preview :https://github.com/RajNarayanPal58/Smart-Hospital-Management/blob/main/Hospital%20Management.png
